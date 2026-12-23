@@ -193,7 +193,7 @@ Specialization: Cybersecurity · IoT · Blockchain
 
 This repository is a fork of the original Network Vulnerability Scanner project.
 
-- **Original Developer:** [Original Developer's GitHub Profile]
+- **Original Developer:** https://github.com/Drago1314
 - **Original Repository:** [Original Project Link]
 
 All original credits and licensing belong to their respective owners. This fork is maintained for learning, educational purposes, and personal exploration.
